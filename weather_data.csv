@@ -1,61 +1,61 @@
 zip_code,city,region,date,max_temp_f,min_temp_f,condition
-90045,Los Angeles,California,2027-01-01,62.6,53.0,Moderate or heavy rain shower
-90045,Los Angeles,California,2027-01-02,60.7,48.0,Sunny
-90045,Los Angeles,California,2027-01-03,58.6,48.3,Cloudy
-10001,New York,New York,2027-01-01,41.4,31.1,Smoky haze
-10001,New York,New York,2027-01-02,40.8,30.5,Smoky haze
-10001,New York,New York,2027-01-03,37.7,27.0,Sunny
-60601,Chicago,Illinois,2027-01-01,42.2,33.0,Overcast
-60601,Chicago,Illinois,2027-01-02,38.9,34.0,Partly Cloudy
-60601,Chicago,Illinois,2027-01-03,41.5,31.8,Overcast
-98101,Seattle,Washington,2027-01-01,44.5,35.8,Overcast
-98101,Seattle,Washington,2027-01-02,42.5,33.6,Cloudy
-98101,Seattle,Washington,2027-01-03,42.0,37.3,Light rain shower
-33101,Miami,Florida,2027-01-01,72.7,60.9,Sunny
-33101,Miami,Florida,2027-01-02,72.1,58.9,Sunny
-33101,Miami,Florida,2027-01-03,72.3,57.0,Sunny
-77001,Houston,Texas,2027-01-01,74.7,60.1,Patchy rain nearby
-77001,Houston,Texas,2027-01-02,74.4,64.5,Patchy rain nearby
-77001,Houston,Texas,2027-01-03,71.4,64.0,Patchy rain nearby
-85001,Phoenix,Arizona,2027-01-01,72.0,51.0,Sunny
-85001,Phoenix,Arizona,2027-01-02,62.0,51.1,Patchy rain nearby
-85001,Phoenix,Arizona,2027-01-03,57.6,45.5,Sunny
-19101,Philadelphia,Pennsylvania,2027-01-01,44.2,29.9,Smoky haze
-19101,Philadelphia,Pennsylvania,2027-01-02,39.7,31.8,Sunny
-19101,Philadelphia,Pennsylvania,2027-01-03,39.5,27.3,Sunny
-78201,San Antonio,Texas,2027-01-01,75.9,59.2,Fog
-78201,San Antonio,Texas,2027-01-02,72.6,64.5,Patchy rain nearby
-78201,San Antonio,Texas,2027-01-03,75.9,56.3,Patchy rain nearby
-92101,San Diego,California,2027-01-01,62.3,53.2,Light rain shower
-92101,San Diego,California,2027-01-02,59.7,51.4,Light rain shower
-92101,San Diego,California,2027-01-03,60.3,53.7,Patchy rain nearby
-75201,Dallas,Texas,2027-01-01,73.9,55.6,Sunny
-75201,Dallas,Texas,2027-01-02,72.4,60.7,Patchy rain nearby
-75201,Dallas,Texas,2027-01-03,71.1,57.2,Sunny
-95101,San Jose,California,2027-01-01,51.0,45.3,Light rain
-95101,San Jose,California,2027-01-02,55.2,44.2,Patchy rain nearby
-95101,San Jose,California,2027-01-03,55.8,47.2,Patchy rain nearby
-78701,Austin,Texas,2027-01-01,73.8,59.5,Patchy rain nearby
-78701,Austin,Texas,2027-01-02,73.4,64.2,Patchy rain nearby
-78701,Austin,Texas,2027-01-03,75.1,56.7,Patchy rain nearby
-32099,Jacksonville,Florida,2027-01-01,58.9,41.5,Sunny
-32099,Jacksonville,Florida,2027-01-02,64.6,39.4,Sunny
-32099,Jacksonville,Florida,2027-01-03,58.4,48.1,Sunny
-76001,Arlington,Texas,2027-01-01,74.1,55.4,Sunny
-76001,Arlington,Texas,2027-01-02,72.2,60.3,Patchy rain nearby
-76001,Arlington,Texas,2027-01-03,71.2,56.5,Sunny
-43085,Columbus,Ohio,2027-01-01,41.7,29.0,Overcast
-43085,Columbus,Ohio,2027-01-02,39.7,27.9,Partly Cloudy
-43085,Columbus,Ohio,2027-01-03,41.0,27.3,Sunny
-28201,Charlotte,North Carolina,2027-01-01,49.1,31.3,Sunny
-28201,Charlotte,North Carolina,2027-01-02,53.7,35.5,Sunny
-28201,Charlotte,North Carolina,2027-01-03,47.1,30.6,Sunny
-46201,Indianapolis,Indiana,2027-01-01,44.6,32.9,Overcast
-46201,Indianapolis,Indiana,2027-01-02,41.6,31.2,Sunny
-46201,Indianapolis,Indiana,2027-01-03,43.5,29.9,Overcast
-94102,San Francisco,California,2027-01-01,52.4,47.2,Patchy rain nearby
-94102,San Francisco,California,2027-01-02,54.8,47.2,Sunny
-94102,San Francisco,California,2027-01-03,56.1,49.2,Patchy rain nearby
-98004,Bellevue,Washington,2027-01-01,45.1,34.1,Overcast
-98004,Bellevue,Washington,2027-01-02,42.5,31.8,Cloudy
-98004,Bellevue,Washington,2027-01-03,42.3,35.7,Light rain shower
+90045,Los Angeles,California,2027-01-02,60.5,49.0,Sunny
+90045,Los Angeles,California,2027-01-03,56.3,48.3,Overcast
+90045,Los Angeles,California,2027-01-04,62.2,53.3,Light rain shower
+10001,New York,New York,2027-01-02,40.7,30.4,Sunny
+10001,New York,New York,2027-01-03,37.6,27.0,Sunny
+10001,New York,New York,2027-01-04,41.9,29.3,Sunny
+60601,Chicago,Illinois,2027-01-02,38.6,34.2,Partly Cloudy
+60601,Chicago,Illinois,2027-01-03,41.2,31.8,Overcast
+60601,Chicago,Illinois,2027-01-04,47.6,37.8,Overcast
+98101,Seattle,Washington,2027-01-02,41.9,34.5,Cloudy
+98101,Seattle,Washington,2027-01-03,41.2,38.4,Light drizzle
+98101,Seattle,Washington,2027-01-04,42.5,34.8,Patchy rain nearby
+33101,Miami,Florida,2027-01-02,72.0,58.7,Sunny
+33101,Miami,Florida,2027-01-03,72.7,57.7,Sunny
+33101,Miami,Florida,2027-01-04,70.4,63.4,Patchy rain nearby
+77001,Houston,Texas,2027-01-02,74.9,62.5,Partly Cloudy
+77001,Houston,Texas,2027-01-03,70.8,63.1,Patchy rain nearby
+77001,Houston,Texas,2027-01-04,72.8,57.5,Partly Cloudy
+85001,Phoenix,Arizona,2027-01-02,61.0,48.7,Patchy rain nearby
+85001,Phoenix,Arizona,2027-01-03,57.3,44.8,Sunny
+85001,Phoenix,Arizona,2027-01-04,60.2,44.9,Partly Cloudy
+19101,Philadelphia,Pennsylvania,2027-01-02,40.5,31.6,Sunny
+19101,Philadelphia,Pennsylvania,2027-01-03,39.2,27.5,Sunny
+19101,Philadelphia,Pennsylvania,2027-01-04,42.7,29.7,Sunny
+78201,San Antonio,Texas,2027-01-02,76.0,64.8,Patchy rain nearby
+78201,San Antonio,Texas,2027-01-03,75.6,55.8,Patchy rain nearby
+78201,San Antonio,Texas,2027-01-04,75.8,50.1,Partly Cloudy
+92101,San Diego,California,2027-01-02,60.8,51.2,Patchy rain nearby
+92101,San Diego,California,2027-01-03,59.8,53.0,Patchy rain nearby
+92101,San Diego,California,2027-01-04,60.7,54.1,Light rain shower
+75201,Dallas,Texas,2027-01-02,72.3,62.5,Patchy rain nearby
+75201,Dallas,Texas,2027-01-03,69.9,56.5,Sunny
+75201,Dallas,Texas,2027-01-04,68.6,50.1,Partly Cloudy
+95101,San Jose,California,2027-01-02,55.7,46.3,Patchy rain nearby
+95101,San Jose,California,2027-01-03,55.6,46.7,Moderate rain
+95101,San Jose,California,2027-01-04,54.8,49.0,Patchy rain nearby
+78701,Austin,Texas,2027-01-02,74.6,65.2,Patchy rain nearby
+78701,Austin,Texas,2027-01-03,74.7,55.3,Sunny
+78701,Austin,Texas,2027-01-04,76.5,50.8,Partly Cloudy
+32099,Jacksonville,Florida,2027-01-02,65.4,40.2,Sunny
+32099,Jacksonville,Florida,2027-01-03,58.5,48.7,Patchy rain nearby
+32099,Jacksonville,Florida,2027-01-04,58.4,46.3,Partly Cloudy
+76001,Arlington,Texas,2027-01-02,72.3,62.2,Patchy rain nearby
+76001,Arlington,Texas,2027-01-03,70.3,56.2,Sunny
+76001,Arlington,Texas,2027-01-04,69.0,50.0,Partly Cloudy
+43085,Columbus,Ohio,2027-01-02,39.9,28.0,Sunny
+43085,Columbus,Ohio,2027-01-03,40.7,27.0,Sunny
+43085,Columbus,Ohio,2027-01-04,43.7,29.5,Cloudy
+28201,Charlotte,North Carolina,2027-01-02,53.0,36.0,Sunny
+28201,Charlotte,North Carolina,2027-01-03,47.5,30.4,Sunny
+28201,Charlotte,North Carolina,2027-01-04,47.9,30.2,Partly Cloudy
+46201,Indianapolis,Indiana,2027-01-02,41.5,30.8,Sunny
+46201,Indianapolis,Indiana,2027-01-03,43.4,29.7,Overcast
+46201,Indianapolis,Indiana,2027-01-04,46.2,35.8,Overcast
+94102,San Francisco,California,2027-01-02,55.0,48.0,Sunny
+94102,San Francisco,California,2027-01-03,55.6,49.9,Patchy rain nearby
+94102,San Francisco,California,2027-01-04,55.1,51.2,Patchy rain nearby
+98004,Bellevue,Washington,2027-01-02,42.3,32.3,Cloudy
+98004,Bellevue,Washington,2027-01-03,41.2,38.3,Light drizzle
+98004,Bellevue,Washington,2027-01-04,42.1,33.1,Patchy rain nearby
